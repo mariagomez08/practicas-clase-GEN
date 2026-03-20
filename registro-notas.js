@@ -10,3 +10,21 @@ estado: 'Aprobó el módulo' (promedio >= 60) o 'Debe recuperar' (promedio < 60)
 • Mostrar el resumen con template literals en formato legible
 
 */
+const prompt = require('prompt-sync')() 
+
+let nombre = prompt("Ingresa el nombre del estudiante: ");
+let cont = 0; 
+let suma = 0;
+
+while ( cont < 5){
+    let nota = parseFloat(prompt("Ingresa una nota: "));
+    suma = suma + nota;
+    cont ++;
+}
+console.log(suma / cont );
+
+
+
+
+
+
